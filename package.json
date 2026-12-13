@@ -144,7 +144,7 @@
     "@wshno/tsconfig": "0.1.1",
     "esbuild": "^0.28.1",
     "eslint": "^10.16.0",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "prettier": "3.10.1",
     "typescript": "^6.0.3",
     "vitest": "^5.1.0"
