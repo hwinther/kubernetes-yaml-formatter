@@ -30,7 +30,8 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 22
-          cache: npm
+          # No cache: a poisoned one would end up in the published extension.
+          package-manager-cache: false
 
       - name: Verify package.json version matches tag
         env:

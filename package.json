@@ -152,5 +152,9 @@
   "dependencies": {
     "yaml": "^2.9.0"
   },
-  "prettier": "@wshno/prettier-config"
+  "prettier": "@wshno/prettier-config",
+  "overrides": {
+    "glob@^13.0.0": "^14.0.6",
+    "minimatch@^10.0.0": "^11.0.10"
+  }
 }
